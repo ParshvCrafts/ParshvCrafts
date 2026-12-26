@@ -97,7 +97,7 @@ Redesigned how a batch ML inference platform resolves model configuration, then 
 <details open>
 <summary><h3>&nbsp;Interlace &nbsp;&middot;&nbsp; Multimodal Fashion Search Engine</h3></summary>
 
-Search **29,000+ ASOS products** by text, image, or both at once. Fashion-tuned CLIP embeddings feed two FAISS indexes, fused with keyword search, so *"like this jacket but in linen"* matches the picture and the words.
+Search **29,971 ASOS products** with words, a photo, or both at once. Fashion-tuned CLIP embeddings feed two FAISS indexes, fused with keyword search, so a photo of a jumper plus *"in pink"* matches the picture and the words.
 
 | | |
 | :--- | :--- |
